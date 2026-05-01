@@ -1,0 +1,17 @@
+{
+  "name": "Claude Code 法人導入支援｜株式会社デジライズ",
+  "short_name": "Claude Code 法人",
+  "description": "Claude Code 研修 × コンサルティングで AI 駆動経営を実現。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0b0b0c",
+  "lang": "ja",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
